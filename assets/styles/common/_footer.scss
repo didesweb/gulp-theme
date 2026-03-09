@@ -1,0 +1,38 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./utilities" as *;
+/*! purgecss start ignore */
+
+#footer {
+    position: relative;
+    z-index: 1;
+    .social-icons {
+        a {
+            width: 28px;
+            height: 28px;
+        }
+    }
+    ul.legal {
+        li {
+            &:before {
+                content: ' · ';
+                margin-left: 7px;
+                margin-right: 3px;
+                vertical-align: -2px;
+            }
+        }
+        li:first-child {
+            &:before {
+                content: unset;
+            }
+        }
+
+    }
+}
+.banner-footer {
+    background-color: #D5CEC6;
+    margin-bottom: -45px;
+}
+
+
+/*! purgecss end ignore */ 

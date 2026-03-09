@@ -1,0 +1,170 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./utilities" as *;
+/*! purgecss start ignore */
+
+.col-1_5{flex: 0 0 12%;max-width:12%}
+@media (min-width: $sm) {
+    .col-sm-1_5{flex: 0 0 12%;max-width:12%}
+}
+@media (min-width: $md) {
+    .col-md-1_5{flex: 0 0 12%;max-width:12%}
+}
+@media (min-width: $lg) {
+    .col-lg-1_5{flex: 0 0 12%;max-width:12%}
+}
+@media (min-width: $xl) {
+    .col-xl-1_5{flex: 0 0 12%;max-width:12%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-1_5{flex: 0 0 12%;max-width:12%}
+}
+
+.col-2_5{flex: 0 0 20%;max-width:20%}
+@media (min-width: $sm) {
+    .col-sm-2_5{flex: 0 0 20%;max-width:20%}
+}
+@media (min-width: $md) {
+    .col-md-2_5{flex: 0 0 20%;max-width:20%}
+}
+@media (min-width: $lg) {
+    .col-lg-2_5{flex: 0 0 20%;max-width:20%}
+}
+@media (min-width: $xl) {
+    .col-xl-2_5{flex: 0 0 20%;max-width:20%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-2_5{flex: 0 0 20%;max-width:20%}
+}
+
+.col-3_5{flex: 0 0 29.1667%;max-width:29.1667%}
+@media (min-width: $sm) {
+    .col-sm-3_5{flex: 0 0 29.1667%;max-width:29.1667%}
+}
+@media (min-width: $md) {
+    .col-md-3_5{flex: 0 0 29.1667%;max-width:29.1667%}
+}
+@media (min-width: $lg) {
+    .col-lg-3_5{flex: 0 0 29.1667%;max-width:29.1667%}
+}
+@media (min-width: $xl) {
+    .col-xl-3_5{flex: 0 0 29.1667%;max-width:29.1667%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-3_5{flex: 0 0 29.1667%;max-width:29.1667%}
+}
+
+.col-4_5{flex: 0 0 37.5%;max-width:37.5%}
+@media (min-width: $sm) {
+    .col-sm-4_5{flex: 0 0 37.5%;max-width:37.5%}
+}
+@media (min-width: $md) {
+    .col-md-4_5{flex: 0 0 37.5%;max-width:37.5%}
+}
+@media (min-width: $lg) {
+    .col-lg-4_5{flex: 0 0 37.5%;max-width:37.5%}
+}
+@media (min-width: $xl) {
+    .col-xl-4_5{flex: 0 0 37.5%;max-width:37.5%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-4_5{flex: 0 0 37.5%;max-width:37.5%}
+}
+.col-5_5{flex: 0 0 45.8333%;max-width:45.8333%}
+@media (min-width: $sm) {
+    .col-sm-5_5{flex: 0 0 45.8333%;max-width:45.8333%}
+}
+@media (min-width: $md) {
+    .col-md-5_5{flex: 0 0 45.8333%;max-width:45.8333%}
+}
+@media (min-width: $lg) {
+    .col-lg-5_5{flex: 0 0 45.8333%;max-width:45.8333%}
+}
+@media (min-width: $xl) {
+    .col-xl-5_5{flex: 0 0 45.8333%;max-width:45.8333%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-5_5{flex: 0 0 45.8333%;max-width:45.8333%}
+}
+.col-6_5{flex: 0 0 54.1667%;max-width:54.1667%}
+@media (min-width: $sm) {
+    .col-sm-6_5{flex: 0 0 54.1667%;max-width:54.1667%}
+}
+@media (min-width: $md) {
+    .col-md-6_5{flex: 0 0 54.1667%;max-width:54.1667%}
+}
+@media (min-width: $lg) {
+    .col-lg-6_5{flex: 0 0 54.1667%;max-width:54.1667%}
+}
+@media (min-width: $xl) {
+    .col-xl-6_5{flex: 0 0 54.1667%;max-width:54.1667%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-6_5{flex: 0 0 54.1667%;max-width:54.1667%}
+}
+.col-7_5{flex: 0 0 62.5%;max-width:62.5%}
+@media (min-width: $sm) {
+    .col-sm-7_5{flex: 0 0 62.5%;max-width:62.5%}
+}
+@media (min-width: $md) {
+    .col-md-7_5{flex: 0 0 62.5%;max-width:62.5%}
+}
+@media (min-width: $lg) {
+    .col-lg-7_5{flex: 0 0 62.5%;max-width:62.5%}
+}
+@media (min-width: $xl) {
+    .col-xl-7_5{flex: 0 0 62.5%;max-width:62.5%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-7_5{flex: 0 0 62.5%;max-width:62.5%}
+}
+.col-8_5{flex: 0 0 70.8333%;max-width:70.8333%}
+@media (min-width: $sm) {
+    .col-sm-8_5{flex: 0 0 70.8333%;max-width:70.8333%}
+}
+@media (min-width: $md) {
+    .col-md-8_5{flex: 0 0 70.8333%;max-width:70.8333%}
+}
+@media (min-width: $lg) {
+    .col-lg-8_5{flex: 0 0 70.8333%;max-width:70.8333%}
+}
+@media (min-width: $xl) {
+    .col-xl-8_5{flex: 0 0 70.8333%;max-width:70.8333%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-8_5{flex: 0 0 70.8333%;max-width:70.8333%}
+}
+.col-9_5{flex: 0 0 80%;max-width:80%}
+@media (min-width: $sm) {
+    .col-sm-9_5{flex: 0 0 80%;max-width:80%}
+}
+@media (min-width: $md) {
+    .col-md-9_5{flex: 0 0 80%;max-width:80%}
+}
+@media (min-width: $lg) {
+    .col-lg-9_5{flex: 0 0 80%;max-width:80%}
+}
+@media (min-width: $xl) {
+    .col-xl-9_5{flex: 0 0 80%;max-width:80%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-9_5{flex: 0 0 80%;max-width:80%}
+}
+
+.col-10_5{flex: 0 0 88%;max-width:88%}
+@media (min-width: $sm) {
+    .col-sm-10_5{flex: 0 0 88%;max-width:88%}
+}
+@media (min-width: $md) {
+    .col-md-10_5{flex: 0 0 88%;max-width:88%}
+}
+@media (min-width: $lg) {
+    .col-lg-10_5{flex: 0 0 88%;max-width:88%}
+}
+@media (min-width: $xl) {
+    .col-xl-10_5{flex: 0 0 88%;max-width:88%}
+}
+@media (min-width: $xxl) {
+    .col-xxl-10_5{flex: 0 0 88%;max-width:88%}
+}
+/*! purgecss end ignore */

@@ -1,0 +1,183 @@
+@use "./common/variables" as *;
+@use "./common/utilities" as *;
+/*! purgecss start ignore */
+@font-face {
+    font-family: WorkSans;
+    font-display:swap;
+    src:url('../fonts/WorkSans.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-weight: 300 700
+}
+@font-face {
+    font-family: IvyPresto;
+    font-display:swap;
+    src:url('../fonts/IvyPresto-Regular.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-weight: 400
+}
+@font-face {
+    font-family: IvyPresto;
+    font-display:swap;
+    src:url('../fonts/IvyPresto-Light.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-weight: 300
+}
+@font-face {
+    font-family: IvyPresto;
+    font-display:swap;
+    src:url('../fonts/IvyPresto-Regular-Italic.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-style: italic;
+    font-weight: 400
+}
+@font-face {
+  font-family: 'icons';
+  src: url('../fonts/icons.woff2') format('woff2');
+}
+body {
+    font-family: WorkSans;
+    color: $txt-dark-secondary;
+    background: #ffffff; 
+    font-size: 16px;
+}
+html, body {
+    overflow-x: hidden
+}
+* {
+    margin: 0;
+    padding: 0
+}
+h2, h3, h4, h5, h6, p {
+    margin-bottom: 15px;
+}
+h2, h3, h4, h5, h6 {
+    font-family: IvyPresto;
+    font-weight: 300;
+    color: $txt-dark;
+}
+h2 { 
+    font-size: 28px;
+    @media (min-width: $md) { font-size: 32px }
+    @media (min-width: $lg) { font-size: 48px }
+    @media (min-width: $xl) { font-size: 54px }
+    @media (min-width: $xxl) { font-size: 64px }
+}
+h3 { 
+    font-size: 26px;
+    @media (min-width: $md) { font-size: 32px }
+    @media (min-width: $lg) { font-size: 36px }
+    @media (min-width: $xl) { font-size: 42px } 
+    @media (min-width: $xxl) { font-size: 48px }
+}
+h4 { 
+    font-size: 24px;
+    @media (min-width: $md) { font-size: 26px }
+    @media (min-width: $lg) { font-size: 28px }
+    @media (min-width: $xl) { font-size: 30px }
+    @media (min-width: $xxl) { font-size: 32px }
+}
+h5 { 
+    font-size: 20px;
+    @media (min-width: $md) { font-size: 22px }
+    @media (min-width: $lg) { font-size: 24px }
+    @media (min-width: $xl) { font-size: 26px }
+    @media (min-width: $xxl) { font-size: 28px }
+}
+h6 { 
+    font-size: 18px;
+    @media (min-width: $md) { font-size: 20px }
+    @media (min-width: $lg) { font-size: 22px }
+    @media (min-width: $xl) { font-size: 24px }
+    @media (min-width: $xxl) { font-size: 26px }
+}
+p {
+    font-size: inherit;
+    line-height: inherit;
+    color: $txt-dark-secondary;
+}
+ul, ol {
+    margin-left: 25px;
+    line-height: 24px;
+    li {
+        margin-bottom: 10px;
+    }
+}
+ul li::marker,
+ol li::marker {
+    color: $txt-dark-secondary;
+}
+figure {
+    max-width: 100%;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+blockquote {
+    border-left: 15px solid $green;
+    padding: 25px 30px 12px 20px;
+    margin-bottom: 20px;
+    background: #fafafa;
+    display: inline-block;
+    font-size:inherit;
+    border-radius: 10px;
+}
+strong {
+    font-weight: 600;
+    color: inherit;
+}
+a {
+    color: $green; 
+    text-decoration: underline;
+    transition: all .4s ease;
+    &:hover {
+        color: $green-dark; 
+    }
+}
+a.btn, .btn>a, a>.btn {
+    @extend %btn;
+    @extend %btn-icon;
+    @extend %btn-black;
+    color: $white !important; 
+    text-decoration: none !important;
+    transition: all .4s ease !important;
+    &:hover {
+        color: $white !important;
+    }
+}
+table {
+    max-width: 100%;
+    border: 1px solid $neutral-30;
+    border-collapse: collapse;
+    font-size: 14px;
+    td {
+        padding: 10px 20px;
+        border: 1px solid $neutral-30;
+    }
+    tr {
+        border: 1px solid $neutral-30;
+    }
+}
+.aligncenter {
+    text-align: center;
+}
+.alignleft {
+    text-align: left;
+
+}
+.alignright {
+    text-align: right;
+}
+img.aligncenter, img.alignleft, img.alignright {
+    display: block;
+}
+img.aligncenter {
+    margin: 0 auto;
+}
+img.alignleft {
+    margin-right: auto;
+}
+img.alignright {
+    margin-left: auto;
+}
+/*! purgecss end ignore */

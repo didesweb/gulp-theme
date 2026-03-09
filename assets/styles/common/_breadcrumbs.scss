@@ -1,0 +1,10 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./utilities" as *;
+#breadcrumbs {
+	color: $body-color;
+	a {
+		color: $body-color;
+		font-weight: 500;
+	}
+}

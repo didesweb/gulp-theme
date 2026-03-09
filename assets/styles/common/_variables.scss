@@ -1,0 +1,186 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+
+/* breakpoints */
+$sm:     576px;
+$md:     768px;
+$lg:     992px;
+$xl:    1200px;
+$xxl:   1366px;
+$xxxl:  1512px;
+
+
+/* box-sizes */
+$box-size-sm:    540px;
+$box-size-md:    720px;
+$box-size-lg:    960px;
+$box-size-xl:   1120px;
+$box-size-xxl:  1240px;
+$box-size-xxxl: 1410px;
+ 
+
+/* grids columns */
+$columns-number: 12;
+
+/* spaces */
+$space-to: 100;  
+$space-step: 1;
+$space-unit: 'px';
+
+/* font sizes */
+$font-from: 8;
+$font-to: 120;
+$font-step: 1;
+$font-to-2: 36;
+$font-step-2: 1;
+$font-unit: 'px';
+
+/* line heights */
+$line-from: 1;
+$line-to: 100;
+$line-step: 1;
+$line-to-2: 50;
+$line-step-2: 1;
+$line-unit: 'px';
+
+/* border radius */
+$border-from: 1;
+$border-to: 200;
+$border-step: 1;
+$border-to-2: 10;
+$border-step-2: 1;
+$border-unit: 'px';
+
+/* borders */
+$border-size-from: 0;
+$border-size-to: 5;
+$border-size-step: 1;
+$border-size-unit: 'px';  
+
+/* z index */
+$zi-from: 0;
+$zi-to: 10000;
+$zi-step: 1;
+$zi-to-2: 50;
+$zi-step-2: 1;
+$zi-unit: '';
+
+/* globals */
+$body-color:            #494D50;
+$body-background:       #ffffff; 
+$body-font-size:        16px; 
+
+/* colors */
+$transparent:           transparent;
+$black:                 #000000;
+$white:                 #ffffff;
+
+$dark:                  #1B1918;
+$dark-secondary:        #494D50;
+$light:                 #ffffff;
+$light-secondary:       #E4E6E7;
+
+$red:                   #E40115;
+$red-dark:              #98010E;
+$red-light:             #FFF0F1;
+$orange:                #e48901;
+$orange-dark:           #a56300;
+$orange-light:          #ffcc7e;
+$yellow:                #fffc2f;
+$yellow-dark:           #b6b300;
+$yellow-light:          #fffebb;
+$green:                 #A8A787;
+$green-dark:            #81805f;
+$green-light:           #d8d7be;
+$blue:                  #1528ff;
+$blue-dark:             #08004e;
+$blue-light:            #9ebeff;
+$blue-info:             #479EBC;
+$gray:                  #c5c8c9;
+$gray-dark:             #BBBDBE;
+$gray-light:            #CCCDCE;
+$brown:                 #897868;
+$sand:                  #E9E4DF;
+$beige:                 #DBC4A9;
+
+$neutral-00:            #FFFFFF;
+$neutral-03:            #F7F7F7;
+$neutral-05:            #F2F2F2;
+$neutral-10:            #CDCCCB;
+$neutral-20:            #CDCCCB;
+$neutral-30:            #B4B2B1;
+$neutral-40:            #A8A6A4;
+$neutral-50:            #837F7C; 
+$neutral-60:            #696779; 
+$neutral-70:            #4F4C4A; 
+$neutral-80:            #363636; 
+$neutral-90:            #0D0D0C; 
+
+$success:               #69A16F; 
+$warning:               #D9BA69; 
+$error:                 #CE6A60; 
+$info:                  #479EBC; 
+$info-light:            #E0F7FF; 
+
+$txt-dark:              #0D0D0C; 
+$txt-dark-secondary:    #494D50; 
+$txt-light:             #FFFFFF; 
+$txt-light-secondary:   #E4E6E7; 
+
+/* array colors */
+$colors: (
+    'transparent':          $transparent,
+    'black':                $black,
+    'white':                $white,
+
+    'dark':                 $dark,
+    'dark-secondary':       $dark-secondary,
+    'light':                $light,
+    'light-secondary':      $light-secondary,
+
+    'red':                  $red,
+    'red-dark':             $red-dark,
+    'red-light':            $red-light,
+    'orange':               $orange,
+    'orange-dark':          $orange-dark,
+    'orange-light':         $orange-light,
+    'yellow':               $yellow,
+    'yellow-dark':          $yellow-dark,
+    'yellow-light':         $yellow-light,
+    'green':                $green,
+    'green-dark':           $green-dark,
+    'green-light':          $green-light,
+    'blue':                 $blue,
+    'blue-dark':            $blue-dark,
+    'blue-light':           $blue-light,
+    'blue-info':            $blue-info,
+    'gray':                 $gray,
+    'gray-dark':            $gray-dark,
+    'gray-light':           $gray-light,
+    'brown':                $brown,
+    'sand':                 $sand,
+    'beige':                 $beige,
+
+    'neutral-00':           $neutral-00,
+    'neutral-03':           $neutral-03,
+    'neutral-05':           $neutral-05,
+    'neutral-10':           $neutral-10,
+    'neutral-20':           $neutral-20,
+    'neutral-30':           $neutral-30,
+    'neutral-40':           $neutral-40,
+    'neutral-50':           $neutral-50,
+    'neutral-60':           $neutral-60,
+    'neutral-70':           $neutral-70,
+    'neutral-80':           $neutral-80,
+    'neutral-90':           $neutral-90,
+
+    'success':              $success,
+    'warning':              $warning,
+    'error':                $error,
+    'info':                 $info,
+    'info-light':           $info-light,
+
+    'txt-dark':             #0D0D0C,
+    'txt-dark-secondary':   #494D50,
+    'txt-light':            #FFFFFF,
+    'txt-light-secondary':  #E4E6E7,
+);

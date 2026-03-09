@@ -1,0 +1,171 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./utilities" as *;
+/*! purgecss start ignore */
+	form input:-ms-input-placeholder,form textarea:-ms-input-placeholder { transition: color .4s ease; color: $txt-dark-secondary;}
+	form input::placeholder,form textarea::placeholder { transition: color .4s ease; color: $txt-dark-secondary;}
+	form input:focus:-ms-input-placeholder,form textarea:focus:-ms-input-placeholder { color: $neutral-05 }
+	form input:focus::placeholder,form textarea:focus::placeholder { color: $neutral-05 }
+
+	input[type=text], input[type=tel], input[type=email], input[type=password], input[type=search], textarea, select {
+		appearance:none;
+		-moz-appearance:none;
+		-webkit-appearance:none;
+		border: none;
+		width: 100%;
+		border-radius: 0;
+		border-bottom: 1px solid $neutral-30;
+		background: transparent;
+		margin-bottom: 18px;
+		padding: 13px 0;
+		font-size: 16px;
+		color: $txt-dark-secondary;
+		height: 50px;
+		&:disabled {
+			background-color: #f0f0f0;
+			color: #a3a3a3;
+		}
+	}
+	input[type=submit], button {
+		@extend %btn;
+		@extend %btn-black;
+	}
+	 button {
+		@extend %btn-icon;
+	}
+	._field-wrapper:has(select) {
+		position: relative;
+		&:before {
+			font-family: icons;
+			content: '\ea03';
+			font-size: 24px;
+			position: absolute;
+			top: 15px;
+			right: 15px;
+			transition: all .5s ease;
+			color: $neutral-50;
+			z-index: 2;
+			pointer-events: none;
+		}
+	}
+
+	input:-webkit-autofill,
+	input:-webkit-autofill:hover, 
+	input:-webkit-autofill:focus,
+	textarea:-webkit-autofill,
+	textarea:-webkit-autofill:hover,
+	textarea:-webkit-autofill:focus,
+	select:-webkit-autofill,
+	select:-webkit-autofill:hover,
+	select:-webkit-autofill:focus {
+	  -webkit-text-fill-color: $txt-dark-secondary;
+	  -webkit-box-shadow: unset;
+	  transition: background-color 5000s ease-in-out 0s;
+	}
+	input[type=checkbox], 
+	input[type=checkbox]:hover, 
+	input[type=checkbox]:focus, 
+	input[type=checkbox]:checked {
+		appearance:none;
+		-moz-appearance:none;
+		-webkit-appearance:none;
+		border: 1px solid $neutral-30;
+		width: 20px;
+		height: 20px;
+		background-color: $white; 
+		transition: all .3s ease;
+		border-radius: 0px;
+		outline: none;
+		-webkit-box-shadow: none;
+		box-shadow: none;
+		cursor: pointer;
+		position: relative;
+		margin-top: -4px;
+	}
+	input[type=checkbox]:checked {
+		border: 1px solid $neutral-30; 
+	}
+	input[type=checkbox]:before {
+		font-size: 12px;
+		transition: all .3s ease;
+		content: '\ea0c';
+		font-family: 'icons';
+	    color: $white; 
+	    position: absolute;
+	    top: 3px;
+	    bottom: 0px;
+	    left: 4px;
+	    right: 0px;
+	}
+	input[type=checkbox]:checked:before {
+		color: $dark-secondary;
+	}
+	input[type=radio] {
+		appearance:none;
+		-moz-appearance:none;
+		-webkit-appearance:none;
+		border: 1px solid $neutral-20;
+		width: 20px;
+		height: 20px;
+		border-radius:  50%;
+		outline: none !important;
+		box-shadow: none !important;
+		padding: 1px 1px !important;
+		margin: 0 5px !important;
+		vertical-align: -4px;
+		background: #fff !important;
+		position: relative;
+		cursor: pointer;
+	}
+	input[type=radio]:focus {
+		border-color: $green !important;
+	}
+	input[type=radio]:checked:before {
+		appearance: none;
+		-moz-appearance: none;
+		-webkit-appearance: none;
+		display: inline-block;
+		background: $green;
+		content: " " !important;
+		border-radius:  50%;
+		border: 1px solid $green;
+		width: 10px;
+		height: 10px;
+		border-radius: 50%;
+		outline: none !important;
+		box-shadow: none;
+		padding: 0 !important;
+		position: absolute;
+		top: 4px;
+		left:4px;
+	}
+	input::-ms-reveal,
+	input::-ms-clear {
+		display: none;
+	}
+	.newsletter .form form {
+		input[type=text], input[type=tel], input[type=email], input[type=password], input[type=search], textarea, select {
+			appearance:none;
+			-moz-appearance:none;
+			-webkit-appearance:none;
+			width: 100%;
+			border-radius: 50px 50px 50px 50px;
+			border: 1px solid $neutral-30;
+			background: transparent;
+			margin-bottom: 18px;
+			padding: 8px 150px 8px 15px;
+			font-size: 16px;
+			color: $txt-dark-secondary;
+			height: 42px;
+			&:disabled {
+				background-color: #f0f0f0;
+				color: #a3a3a3;
+			}
+		}
+		input[type=submit], button {
+			position: absolute;
+			top: 0;
+			right: 0;
+		}
+	}
+/*! purgecss end ignore */ 

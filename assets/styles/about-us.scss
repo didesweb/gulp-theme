@@ -1,0 +1,63 @@
+@use "./common/variables" as *;
+/*! purgecss start ignore */
+#bloque-1 {
+	.bloque-1 {
+		min-height: 100vh;
+	}
+	.gradient {
+		background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 35.87%, rgba(44, 40, 33, 0.80) 100%);
+	}
+}
+#bloque-2 {
+	.shadow {
+		background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 55%, rgba(44, 40, 33, 0.60) 100%);
+	}
+	.odd {
+		border-radius: 130px 0 0 0;
+		height: 336px;
+		@media (min-width: $md) {
+			height: 100%;
+		}
+		&:hover {
+			.img-cover {
+				transform: scale(1.2);
+			}
+		}
+	}
+	.even {
+		height: 336px;
+		@media (min-width: $md) {
+			height: 100%;
+		}
+		border-radius: 0 0 130px 0;
+		&:hover {
+			.img-cover {
+				transform: scale(1.2);
+			}
+		}
+	}
+} 
+#bloque-3 {
+	.shadow {
+		background: linear-gradient(90deg, #5C5956 0%, #5C5956 30%, #5C5956 0%, transparent 100%);
+	}
+} 
+#bloque-4 {
+	.shadow {
+		background: linear-gradient(90deg, #897868 0%, #897868 20%, #897868 0%, transparent 100%);
+	}
+} 
+#bloque-8 {
+	.lSSlideWrapper, .lSSlideOuter {
+		overflow: visible;
+	}
+	ul.lSPager.lSpg {
+		display: flex;
+		justify-content: space-between;
+		li {
+			visibility: hidden;
+		}
+	}
+} 
+
+/*! purgecss end ignore */

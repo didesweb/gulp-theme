@@ -1,0 +1,204 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+/*! purgecss start ignore */
+
+@font-face {
+  font-family: 'icons';
+  src: url('../fonts/icons.woff2') format('woff2');
+}
+
+/* base class */
+.icon {
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  font-family: 'icons';
+  line-height: 1;
+  color: inherit;
+  flex-shrink: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* size examples - relative units */
+.icon-sm {
+  font-size: 0.8em;
+}
+
+.icon-lg {
+  font-size: 1.2em;
+}
+
+/* size examples - absolute units */
+.icon-16 {
+  font-size: 16px;
+}
+
+.icon-32 {
+  font-size: 32px;
+}
+
+/* rotate the icon infinitely */
+.icon-is-spinning {
+  animation: icon-spin 1s infinite linear;
+}
+
+@keyframes icon-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* transform */
+.icon-rotate-90 {
+  transform: rotate(90deg);
+}
+
+.icon-rotate-180 {
+  transform: rotate(180deg);
+}
+
+.icon-rotate-270 {
+  transform: rotate(270deg);
+}
+
+.icon-flip-y {
+  transform: scaleY(-1);
+}
+
+.icon-flip-x {
+  transform: scaleX(-1);
+}
+
+/* icons */
+.icon-angle-down::before {
+  content: "\ea03";
+}
+
+.icon-angle-left::before {
+  content: "\ea04";
+}
+
+.icon-angle-right::before {
+  content: "\ea05";
+}
+
+.icon-angle-up::before {
+  content: "\ea06";
+}
+
+.icon-arrow-down-long::before {
+  content: "\ea07";
+}
+
+.icon-arrow-left-long::before {
+  content: "\ea08";
+}
+
+.icon-arrow-right-long::before {
+  content: "\ea09";
+}
+
+.icon-arrow-up-long::before {
+  content: "\ea0a";
+}
+
+.icon-check::before {
+  content: "\ea0c";
+}
+
+.icon-circle-info::before {
+  content: "\ea0d";
+}
+
+.icon-circle-info-solid::before {
+  content: "\ea0e";
+}
+
+.icon-comment::before {
+  content: "\ea0f";
+}
+
+.icon-cookie-bite::before {
+  content: "\ea10";
+}
+
+.icon-envelope::before {
+  content: "\ea11";
+}
+
+.icon-eye::before {
+  content: "\ea12";
+}
+
+.icon-eye-slash::before {
+  content: "\ea13";
+}
+
+.icon-facebook::before {
+  content: "\ea14";
+}
+
+.icon-home::before {
+  content: "\ea15";
+}
+
+.icon-instagram::before {
+  content: "\ea16";
+}
+
+.icon-linkedin::before {
+  content: "\ea17";
+}
+
+.icon-location-dot::before {
+  content: "\ea18";
+}
+
+.icon-magnifying-glass::before {
+  content: "\ea19";
+}
+
+.icon-phone::before {
+  content: "\ea1a";
+}
+
+.icon-pinterest::before {
+  content: "\ea1b";
+}
+
+.icon-play-solid-b::before {
+  content: "\ea1c";
+}
+
+.icon-tiktok::before {
+  content: "\ea1d";
+}
+
+.icon-user-1::before {
+  content: "\ea1e";
+}
+
+.icon-user-2::before {
+  content: "\ea1f";
+}
+
+.icon-whatsapp::before {
+  content: "\ea20";
+}
+
+.icon-x::before {
+  content: "\ea21";
+}
+
+.icon-xmark::before {
+  content: "\ea22";
+}
+
+.icon-youtube::before {
+  content: "\ea23";
+}
+/*! purgecss end ignore */ 

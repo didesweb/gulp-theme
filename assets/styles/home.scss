@@ -1,0 +1,112 @@
+@use "./common/variables" as *;
+/*! purgecss start ignore */
+#bloque-1 {
+	.bloque-1 {
+		min-height: 100vh;
+	}
+	.gradient {
+		background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 35.87%, rgba(44, 40, 33, 0.80) 100%);
+	}
+	&:after {
+		content: "";
+		position: absolute;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		height: 148px; 
+		background: #fff;
+		clip-path: polygon(0 100%, 100% 0, 100% 100%, 0 100%);
+		z-index: 3;
+	}
+}
+#bloque-2 {
+	.shadow {
+		background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 55%, rgba(44, 40, 33, 0.60) 100%);
+	}
+	.imagen_1 {
+		border-radius: 130px 0 0 0;
+		height: 336px;
+		@media (min-width: $md) {
+			height: 100%;
+		}
+		&:hover {
+			.img-cover {
+				transform: scale(1.2);
+			}
+		}
+	}
+	.imagen_2 {
+		height: 336px;
+		@media (min-width: $md) {
+			height: 100%;
+		}
+		border-radius: 0 130px 0 0;
+		&:hover {
+			.img-cover {
+				transform: scale(1.2);
+			}
+		}
+	}
+	.imagen_3 {
+		height: 336px;
+		@media (min-width: $md) {
+			height: 100%;
+		}
+		border-radius: 0 0 0 130px;
+		&:hover {
+			.img-cover {
+				transform: scale(1.2);
+			}
+		}
+	}
+	.imagen_4 {
+		height: 336px;
+		@media (min-width: $md) {
+			height: 100%;
+		}
+		border-radius: 0 0 130px 0;
+		&:hover {
+			.img-cover {
+				transform: scale(1.2);
+			}
+		}
+	}
+} 
+#bloque-3 {
+	.shadow {
+		background: linear-gradient(90deg, #5C5956 0%, #5C5956 30%, #5C5956 0%, transparent 100%);
+	}
+} 
+#bloque-4 {
+	.shadow {
+		background: linear-gradient(0deg, rgba(79, 76, 74, 0.30) 0%, rgba(79, 76, 74, 0.30) 100%);
+		&:hover {
+			background: linear-gradient(0deg, rgba(137, 120, 104, 0.40) 0%, rgba(137, 120, 104, 0.40) 100%);
+		}
+	}
+	.lSSlideWrapper, .lSSlideOuter {
+		overflow: visible;
+	}
+	.link {
+		.cover {
+			transition: all .5s ease;
+			background-color: rgba(133, 112, 93, 0);
+		}
+		&:hover {
+			.cover {
+				background-color: rgba(133, 112, 93, 0.35);
+			}
+		}
+	}
+} 
+#bloque-5 {
+	.shadow {
+		background: linear-gradient(-90deg, #897868 0%, #897868 20%, #897868 0%, transparent 100%);
+	}
+} 
+#bloque-7 {
+	.shadow {
+		background: linear-gradient(90deg, #897868 0%, #897868 20%, #897868 0%, transparent 100%);
+	}
+} 
+/*! purgecss end ignore */

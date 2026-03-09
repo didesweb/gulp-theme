@@ -1,0 +1,345 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./mixins" as *;
+
+/* box */
+.box{width:100%}
+@media(min-width:  $sm) {.box {max-width:$box-size-sm}}
+@media(min-width:  $md) {.box {max-width:$box-size-md}}
+@media(min-width:  $lg) {.box {max-width:$box-size-lg}}
+@media(min-width:  $xl) {.box {max-width:$box-size-xl}}  
+@media(min-width: $xxl) {.box {max-width:$box-size-xxl}}
+@media(min-width:$xxxl) {.box {max-width:$box-size-xxxl}}
+
+/* positions */
+@include xs { @include positions($breakpoint: ''); }
+@include sm { @include positions($breakpoint: 'sm-'); } 
+@include md { @include positions($breakpoint: 'md-'); }
+@include lg { @include positions($breakpoint: 'lg-'); }
+@include xl { @include positions($breakpoint: 'xl-'); }
+@include xxl { @include positions($breakpoint: 'xxl-'); }
+@include xxxl { @include positions($breakpoint: 'xxxl-'); }
+
+/* floats */
+@include xs { @include floats($breakpoint: ''); }
+@include sm { @include floats($breakpoint: 'sm-'); }
+@include md { @include floats($breakpoint: 'md-'); }
+@include lg { @include floats($breakpoint: 'lg-'); }
+@include xl { @include floats($breakpoint: 'xl-'); }
+@include xxl { @include floats($breakpoint: 'xxl-'); }
+@include xxxl { @include floats($breakpoint: 'xxxl-'); }
+
+/*clear*/
+@include xs { @include clears($breakpoint: ''); }
+@include sm { @include clears($breakpoint: 'sm-'); }
+@include md { @include clears($breakpoint: 'md-'); }
+@include lg { @include clears($breakpoint: 'lg-'); }
+@include xl { @include clears($breakpoint: 'xl-'); }
+@include xxl { @include clears($breakpoint: 'xxl-'); }
+@include xxxl { @include clears($breakpoint: 'xxxl-'); }
+
+/*box-sizing*/
+@include xs { @include boxSizings($breakpoint: ''); }
+@include sm { @include boxSizings($breakpoint: 'sm-'); }
+@include md { @include boxSizings($breakpoint: 'md-'); }
+@include lg { @include boxSizings($breakpoint: 'lg-'); }
+@include xl { @include boxSizings($breakpoint: 'xl-'); }
+@include xxl { @include boxSizings($breakpoint: 'xxl-'); }
+@include xxxl { @include boxSizings($breakpoint: 'xxxl-'); }
+
+/*overflow*/
+@include xs { @include overflows($breakpoint: ''); }
+@include sm { @include overflows($breakpoint: 'sm-'); }
+@include md { @include overflows($breakpoint: 'md-'); }
+@include lg { @include overflows($breakpoint: 'lg-'); }
+@include xl { @include overflows($breakpoint: 'xl-'); }
+@include xxl { @include overflows($breakpoint: 'xxl-'); }
+@include xxxl { @include overflows($breakpoint: 'xxxl-'); }
+
+/*resize*/
+@include xs { @include Resizes($breakpoint: ''); }
+@include sm { @include Resizes($breakpoint: 'sm-'); }
+@include md { @include Resizes($breakpoint: 'md-'); }
+@include lg { @include Resizes($breakpoint: 'lg-'); }
+@include xl { @include Resizes($breakpoint: 'xl-'); }
+@include xxl { @include Resizes($breakpoint: 'xxl-'); }
+@include xxxl { @include Resizes($breakpoint: 'xxxl-'); }
+
+/*cursor*/
+@include xs { @include Cursors($breakpoint: ''); }
+@include sm { @include Cursors($breakpoint: 'sm-'); }
+@include md { @include Cursors($breakpoint: 'md-'); }
+@include lg { @include Cursors($breakpoint: 'lg-'); }
+@include xl { @include Cursors($breakpoint: 'xl-'); }
+@include xxl { @include Cursors($breakpoint: 'xxl-'); }
+@include xxxl { @include Cursors($breakpoint: 'xxxl-'); }
+
+/* font-weight */
+@include xs { @include fontWeights($breakpoint: ''); }
+@include sm { @include fontWeights($breakpoint: 'sm-'); }
+@include md { @include fontWeights($breakpoint: 'md-'); }
+@include lg { @include fontWeights($breakpoint: 'lg-'); }
+@include xl { @include fontWeights($breakpoint: 'xl-'); }
+@include xxl { @include fontWeights($breakpoint: 'xxl-'); }
+@include xxxl { @include fontWeights($breakpoint: 'xxxl-'); }
+   
+/*font-style*/
+@include xs { @include fontStyles($breakpoint: ''); }
+@include sm { @include fontStyles($breakpoint: 'sm-'); }
+@include md { @include fontStyles($breakpoint: 'md-'); }
+@include lg { @include fontStyles($breakpoint: 'lg-'); }
+@include xl { @include fontStyles($breakpoint: 'xl-'); }
+@include xxl { @include fontStyles($breakpoint: 'xxl-'); }
+@include xxxl { @include fontStyles($breakpoint: 'xxxl-'); }
+
+/*vertical-align*/
+@include xs { @include verticalAligns($breakpoint: ''); }
+@include sm { @include verticalAligns($breakpoint: 'sm-'); }
+@include md { @include verticalAligns($breakpoint: 'md-'); }
+@include lg { @include verticalAligns($breakpoint: 'lg-'); }
+@include xl { @include verticalAligns($breakpoint: 'xl-'); }
+@include xxl { @include verticalAligns($breakpoint: 'xxl-'); }
+@include xxxl { @include verticalAligns($breakpoint: 'xxxl-'); }
+
+/* text-align */
+@include xs { @include textAligns($breakpoint: ''); }
+@include sm { @include textAligns($breakpoint: 'sm-'); }
+@include md { @include textAligns($breakpoint: 'md-'); }
+@include lg { @include textAligns($breakpoint: 'lg-'); }
+@include xl { @include textAligns($breakpoint: 'xl-'); }
+@include xxl { @include textAligns($breakpoint: 'xxl-'); }
+@include xxxl { @include textAligns($breakpoint: 'xxxl-'); }
+
+/*visibility*/
+@include xs { @include visibilitys($breakpoint: ''); }
+@include sm { @include visibilitys($breakpoint: 'sm-'); }
+@include md { @include visibilitys($breakpoint: 'md-'); }
+@include lg { @include visibilitys($breakpoint: 'lg-'); }
+@include xl { @include visibilitys($breakpoint: 'xl-'); }
+@include xxl { @include visibilitys($breakpoint: 'xxl-'); }
+@include xxxl { @include visibilitys($breakpoint: 'xxxl-'); }
+
+/*text-transform*/ 
+@include xs { @include textTransforms($breakpoint: ''); }
+@include sm { @include textTransforms($breakpoint: 'sm-'); }
+@include md { @include textTransforms($breakpoint: 'md-'); }
+@include lg { @include textTransforms($breakpoint: 'lg-'); }
+@include xl { @include textTransforms($breakpoint: 'xl-'); }
+@include xxl { @include textTransforms($breakpoint: 'xxl-'); }
+@include xxxl { @include textTransforms($breakpoint: 'xxxl-'); }
+
+/*text-decoration*/    
+@include xs { @include textDecorations($breakpoint: ''); }
+@include sm { @include textDecorations($breakpoint: 'sm-'); }
+@include md { @include textDecorations($breakpoint: 'md-'); }
+@include lg { @include textDecorations($breakpoint: 'lg-'); }
+@include xl { @include textDecorations($breakpoint: 'xl-'); }
+@include xxl { @include textDecorations($breakpoint: 'xxl-'); }
+@include xxxl { @include textDecorations($breakpoint: 'xxxl-'); }
+
+/*white-space*/
+@include xs { @include whiteSpaces($breakpoint: ''); }
+@include sm { @include whiteSpaces($breakpoint: 'sm-'); }
+@include md { @include whiteSpaces($breakpoint: 'md-'); }
+@include lg { @include whiteSpaces($breakpoint: 'lg-'); }
+@include xl { @include whiteSpaces($breakpoint: 'xl-'); }
+@include xxl { @include whiteSpaces($breakpoint: 'xxl-'); }
+@include xxxl { @include whiteSpaces($breakpoint: 'xxxl-'); }
+
+/*white-space-collapse*/
+@include xs { @include whiteSpaceCollapses($breakpoint: ''); }
+@include sm { @include whiteSpaceCollapses($breakpoint: 'sm-'); }
+@include md { @include whiteSpaceCollapses($breakpoint: 'md-'); }
+@include lg { @include whiteSpaceCollapses($breakpoint: 'lg-'); }
+@include xl { @include whiteSpaceCollapses($breakpoint: 'xl-'); }
+@include xxl { @include whiteSpaceCollapses($breakpoint: 'xxl-'); }
+@include xxxl { @include whiteSpaceCollapses($breakpoint: 'xxxl-'); }
+
+/*word-break*/
+@include xs { @include wordBreaks($breakpoint: ''); }
+@include sm { @include wordBreaks($breakpoint: 'sm-'); }
+@include md { @include wordBreaks($breakpoint: 'md-'); }
+@include lg { @include wordBreaks($breakpoint: 'lg-'); }
+@include xl { @include wordBreaks($breakpoint: 'xl-'); }
+@include xxl { @include wordBreaks($breakpoint: 'xxl-'); }
+@include xxxl { @include wordBreaks($breakpoint: 'xxxl-'); }
+
+/*word-wraps*/
+@include xs { @include wordWraps($breakpoint: ''); }
+@include sm { @include wordWraps($breakpoint: 'sm-'); }
+@include md { @include wordWraps($breakpoint: 'md-'); }
+@include lg { @include wordWraps($breakpoint: 'lg-'); }
+@include xl { @include wordWraps($breakpoint: 'xl-'); }
+@include xxl { @include wordWraps($breakpoint: 'xxl-'); }
+@include xxxl { @include wordWraps($breakpoint: 'xxxl-'); }
+
+/*background*/
+@include xs { @include backgrounds($breakpoint: ''); }
+@include sm { @include backgrounds($breakpoint: 'sm-'); }
+@include md { @include backgrounds($breakpoint: 'md-'); }
+@include lg { @include backgrounds($breakpoint: 'lg-'); }
+@include xl { @include backgrounds($breakpoint: 'xl-'); }
+@include xxl { @include backgrounds($breakpoint: 'xxl-'); }
+@include xxxl { @include backgrounds($breakpoint: 'xxxl-'); }
+
+/*list-style-type*/
+@include xs { @include listStyles($breakpoint: ''); }
+@include sm { @include listStyles($breakpoint: 'sm-'); }
+@include md { @include listStyles($breakpoint: 'md-'); }
+@include lg { @include listStyles($breakpoint: 'lg-'); }
+@include xl { @include listStyles($breakpoint: 'xl-'); }
+@include xxl { @include listStyles($breakpoint: 'xxl-'); }
+@include xxxl { @include listStyles($breakpoint: 'xxxl-'); }
+
+/*outline*/
+@include xs { @include outlines($breakpoint: ''); }
+@include sm { @include outlines($breakpoint: 'sm-'); }
+@include md { @include outlines($breakpoint: 'md-'); }
+@include lg { @include outlines($breakpoint: 'lg-'); }
+@include xl { @include outlines($breakpoint: 'xl-'); }
+@include xxl { @include outlines($breakpoint: 'xxl-'); }
+@include xxxl { @include outlines($breakpoint: 'xxxl-'); }
+
+/*display*/
+@include xs { @include displays($breakpoint: ''); }
+@include sm { @include displays($breakpoint: 'sm-'); }
+@include md { @include displays($breakpoint: 'md-'); }
+@include lg { @include displays($breakpoint: 'lg-'); }
+@include xl { @include displays($breakpoint: 'xl-'); }
+@include xxl { @include displays($breakpoint: 'xxl-'); }
+@include xxxl { @include displays($breakpoint: 'xxxl-'); }
+
+/*flex direction*/
+@include xs { @include flexDirections($breakpoint: ''); }
+@include sm { @include flexDirections($breakpoint: 'sm-'); }
+@include md { @include flexDirections($breakpoint: 'md-'); }
+@include lg { @include flexDirections($breakpoint: 'lg-'); }
+@include xl { @include flexDirections($breakpoint: 'xl-'); }
+@include xxl { @include flexDirections($breakpoint: 'xxl-'); }
+@include xxxl { @include flexDirections($breakpoint: 'xxxl-'); }
+
+/*justify-content*/
+@include xs { @include justifyContents($breakpoint: ''); }
+@include sm { @include justifyContents($breakpoint: 'sm-'); }
+@include md { @include justifyContents($breakpoint: 'md-'); }
+@include lg { @include justifyContents($breakpoint: 'lg-'); }
+@include xl { @include justifyContents($breakpoint: 'xl-'); }
+@include xxl { @include justifyContents($breakpoint: 'xxl-'); }
+@include xxxl { @include justifyContents($breakpoint: 'xxxl-'); }
+
+/*align-self*/
+@include xs { @include alignSelfs($breakpoint: ''); }
+@include sm { @include alignSelfs($breakpoint: 'sm-'); }
+@include md { @include alignSelfs($breakpoint: 'md-'); }
+@include lg { @include alignSelfs($breakpoint: 'lg-'); }
+@include xl { @include alignSelfs($breakpoint: 'xl-'); }
+@include xxl { @include alignSelfs($breakpoint: 'xxl-'); }
+@include xxxl { @include alignSelfs($breakpoint: 'xxxl-'); }
+
+/*align-content*/
+@include xs { @include alignContents($breakpoint: ''); }
+@include sm { @include alignContents($breakpoint: 'sm-'); }
+@include md { @include alignContents($breakpoint: 'md-'); }
+@include lg { @include alignContents($breakpoint: 'lg-'); }
+@include xl { @include alignContents($breakpoint: 'xl-'); }
+@include xxl { @include alignContents($breakpoint: 'xxl-'); }
+@include xxxl { @include alignContents($breakpoint: 'xxxl-'); }
+
+/*align-items*/
+@include xs { @include alignItems($breakpoint: ''); }
+@include sm { @include alignItems($breakpoint: 'sm-'); }
+@include md { @include alignItems($breakpoint: 'md-'); }
+@include lg { @include alignItems($breakpoint: 'lg-'); }
+@include xl { @include alignItems($breakpoint: 'xl-'); }
+@include xxl { @include alignItems($breakpoint: 'xxl-'); }
+@include xxxl { @include alignItems($breakpoint: 'xxxl-'); }
+
+/*border-style*/
+@include xs { @include borderStyles($breakpoint: ''); }
+@include sm { @include borderStyles($breakpoint: 'sm-'); }
+@include md { @include borderStyles($breakpoint: 'md-'); }
+@include lg { @include borderStyles($breakpoint: 'lg-'); }
+@include xl { @include borderStyles($breakpoint: 'xl-'); }
+@include xxl { @include borderStyles($breakpoint: 'xxl-'); }
+@include xxxl { @include borderStyles($breakpoint: 'xxxl-'); }  
+
+/*sizes*/
+@include xs { @include sizes($breakpoint: ''); }
+@include sm { @include sizes($breakpoint: 'sm-'); }
+@include md { @include sizes($breakpoint: 'md-'); }
+@include lg { @include sizes($breakpoint: 'lg-'); }
+@include xl { @include sizes($breakpoint: 'xl-'); }
+@include xxl { @include sizes($breakpoint: 'xxl-'); }
+@include xxxl { @include sizes($breakpoint: 'xxxl-'); }  
+
+/* grids */
+@include xs { @include grids($breakpoint: ''); }
+@include sm { @include grids($breakpoint: 'sm'); }
+@include md { @include grids($breakpoint: 'md'); }
+@include lg { @include grids($breakpoint: 'lg'); }
+@include xl { @include grids($breakpoint: 'xl'); }
+@include xxl { @include grids($breakpoint: 'xxl'); }
+@include xxxl { @include grids($breakpoint: 'xxxl'); }
+
+/* margins */
+@include xs { @include margins($breakpoint: ''); }
+@include sm { @include margins($breakpoint: 'sm-'); }
+@include md { @include margins($breakpoint: 'md-'); }
+@include lg { @include margins($breakpoint: 'lg-'); }
+@include xl { @include margins($breakpoint: 'xl-'); }
+@include xxl { @include margins($breakpoint: 'xxl-'); }
+@include xxxl { @include margins($breakpoint: 'xxxl-'); }
+
+/* paddings */
+@include xs { @include paddings($breakpoint: ''); }
+@include sm { @include paddings($breakpoint: 'sm-'); }
+@include md { @include paddings($breakpoint: 'md-'); }
+@include lg { @include paddings($breakpoint: 'lg-'); }
+@include xl { @include paddings($breakpoint: 'xl-'); }
+@include xxl { @include paddings($breakpoint: 'xxl-'); }
+@include xxxl { @include paddings($breakpoint: 'xxxl-'); }
+
+/* fontSizes */
+@include xs { @include fontSizes($breakpoint: ''); }
+@include sm { @include fontSizes($breakpoint: 'sm-'); }
+@include md { @include fontSizes($breakpoint: 'md-'); }
+@include lg { @include fontSizes($breakpoint: 'lg-'); }
+@include xl { @include fontSizes($breakpoint: 'xl-'); }
+@include xxl { @include fontSizes($breakpoint: 'xxl-'); }
+@include xxxl { @include fontSizes($breakpoint: 'xxxl-'); }
+
+/* lineHeights */
+@include xs { @include lineHeights($breakpoint: ''); }
+@include sm { @include lineHeights($breakpoint: 'sm-'); }
+@include md { @include lineHeights($breakpoint: 'md-'); }
+@include lg { @include lineHeights($breakpoint: 'lg-'); }
+@include xl { @include lineHeights($breakpoint: 'xl-'); }
+@include xxl { @include lineHeights($breakpoint: 'xxl-'); }
+@include xxxl { @include lineHeights($breakpoint: 'xxxl-'); }
+
+/*border-radius*/
+@include xs { @include borderRadius($breakpoint: ''); }
+@include sm { @include borderRadius($breakpoint: 'sm-'); }
+@include md { @include borderRadius($breakpoint: 'md-'); }
+@include lg { @include borderRadius($breakpoint: 'lg-'); }
+@include xl { @include borderRadius($breakpoint: 'xl-'); }
+@include xxl { @include borderRadius($breakpoint: 'xxl-'); }
+@include xxxl { @include borderRadius($breakpoint: 'xxxl-'); }
+
+/* borderSizes */
+@include xs { @include borderSizes($breakpoint: ''); }
+@include sm { @include borderSizes($breakpoint: 'sm-'); }
+@include md { @include borderSizes($breakpoint: 'md-'); }
+@include lg { @include borderSizes($breakpoint: 'lg-'); }
+@include xl { @include borderSizes($breakpoint: 'xl-'); }
+@include xxl { @include borderSizes($breakpoint: 'xxl-'); }
+@include xxxl { @include borderSizes($breakpoint: 'xxxl-'); }
+
+/*zIndex*/
+@include xs { @include zIndex($breakpoint: ''); }
+@include sm { @include zIndex($breakpoint: 'sm-'); }
+@include md { @include zIndex($breakpoint: 'md-'); }
+@include lg { @include zIndex($breakpoint: 'lg-'); }
+@include xl { @include zIndex($breakpoint: 'xl-'); }
+@include xxl { @include zIndex($breakpoint: 'xxl-'); }
+@include xxxl { @include zIndex($breakpoint: 'xxxl-'); }

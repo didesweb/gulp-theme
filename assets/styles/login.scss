@@ -1,0 +1,230 @@
+@use "./common/variables" as *;
+/*! purgecss start ignore */
+body {
+    background-color: #ffffff !important;
+    font-size: 15px !important; 
+    color: #272625 !important;
+    background-size: cover;
+    background-position: center; 
+    overflow-x: unset !important;
+    padding-top: 90px;
+    @media(min-width:  $sm) { padding-top: 100px; }
+    @media(min-width:  $lg) { padding-top: 110px; }
+    @media(min-width:  $xl) { padding-top: 150px; }
+    @media(min-width:  $xxxl) { padding-top: 160px; }
+    background-image: url('../images/login-side.jpg');
+}
+#login{
+    width:550px;
+    max-width:calc(100% - 30px); 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    background: #ffffff;
+    margin: 50px 15px;
+    @media(min-width:  $sm) { padding: 40px; margin:  65px auto }
+    @media(min-width:  $md) { padding: 50px; margin:  80px auto }
+    @media(min-width:  $lg) { padding: 60px; margin: 100px auto }
+    border: 1px solid #cdcdcb;
+    box-sizing: border-box;
+    box-shadow: none !important;
+    border-radius: 24px;
+    height: auto;
+    input[type=text],
+    input[type=tel],
+    input[type=email], 
+    input[type=password] {
+        margin-bottom: 0px;
+    }
+    input#wp-submit {
+        display: inline-block;
+        transition: all .4s ease;
+        &:hover {
+            opacity: .7;
+        }
+    }
+}
+p {
+    margin-bottom: 20px;
+    word-wrap: break-word;
+}
+#login h1 {
+    margin-bottom: 20px;
+    margin-top: 15px;
+    font-family: IvyPresto;
+    font-weight: 400 !important;
+}
+#login h1 a {
+    background-image: none !important;
+    text-indent: unset;
+    width: auto;
+    height: auto;
+    color: $txt-dark;
+    position: relative;
+    z-index: 1;
+    outline: none !important;
+    pointer-events: none;
+    font-size: 38px;
+    @media (min-width: $sm) {
+        font-size: 40px;
+    }
+    @media (min-width: $md) {
+        font-size: 42px;
+    }
+    @media (min-width: $lg) {
+        font-size: 44px;
+    }
+    @media (min-width: $xl) {
+        font-size: 46px;
+    }
+    @media (min-width: $xxl) {
+        font-size: 48px;
+    }
+}
+#registerform p.submit {
+    display: block !important;
+}
+.login #backtoblog a, .login #nav a, .notice.notice-info.message.reset-pass a {
+    color: #272625;
+    text-decoration: underline;
+    transition: all .4s ease;
+}
+.login #backtoblog a:hover, .login #nav a:hover {
+    opacity: .7;
+}
+.login #login_error {
+    border-left-color: transparent !important;
+}
+.login #nav {
+    padding: 0;
+}
+.login #login_error, .login .message {
+    border-left: 0px solid transparent !important;
+    border-left-color: transparent !important;
+    padding: 0px;
+    margin-left: 0;
+    margin-bottom: 0px;
+    background-color: transparent !important;
+    -webkit-box-shadow: unset !important;
+    box-shadow: unset !important;
+}
+#first_name,
+#backtoblog,
+input#user_email,
+h1.screen-reader-text,
+.language-switcher,
+.privacy-policy-page-link,
+#registerform label[for="user_email"] {
+    display:none !important;
+}
+p.submit {
+    margin-left: 0px;
+}
+p.message {
+    margin-top: 35px;
+}
+.message.register {
+    text-align:left;
+    box-shadow: unset;
+}
+.login label {
+    display: none;
+}
+#caps-warning {
+    display: none;
+}
+.forgetmenot {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.forgetmenot label, .pw-weak label {
+    margin-top: 9px;
+    cursor: pointer;
+    display: inline-block;
+}
+p#login-message {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+.login-action-login .login form.shake {
+    transform: translate(-50%, -50%) !important;
+}
+button:has(.dashicons) {
+    border: none !important;
+    &:after {
+        content: none !important;
+    }
+}
+.dashicons-visibility:before { 
+    content: "\f177";
+}
+.dashicons-hidden:before {
+    content: "\f530";
+}
+.dashicons, .dashicons-before:before {
+    font-family: dashicons;
+    display: inline-block;
+    line-height: 1;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: inherit;
+    text-transform: none;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    width: 20px;
+    height: 20px;
+    font-size: 20px;
+    vertical-align: -9px !important;
+    text-align: center;
+    transition: color .1sease-in;
+}
+span.dashicons.dashicons-visibility {
+    color: #5B6471 !important;
+}
+.wp-pwd {
+    position: relative;
+    button {
+        position: absolute;
+        top: 9px;
+        right: 16px;
+        background-color: transparent;
+        padding:0;
+        color: #5B6471 !important;
+        &:hover {
+            background-color: transparent;
+        }
+    }
+}
+.notice.notice-info.message {
+    display: none !important;
+}
+#login-message.notice.notice-info.message,
+#login .notice.notice-info.message.reset-pass {
+    display: block !important;
+}
+#login-message a{
+    color: $neutral-60 !important;
+    text-decoration: underline !important;
+}
+input[type=checkbox]#rememberme {
+        vertical-align: -4px;
+} 
+#resetpassform #user_login {
+    display: none !important;
+}
+button.button.wp-generate-pw.hide-if-no-js.skip-aria-expanded {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    margin-top: 15px;
+}
+p.description.indicator-hint {
+    display: none; 
+}
+.pw-weak label {
+    vertical-align: 3px;
+}
+/*! purgecss end ignore */

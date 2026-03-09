@@ -1,0 +1,191 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./utilities" as *;
+/*! purgecss start ignore */
+@font-face {
+    font-family: WorkSans;
+    font-display:swap;
+    src:url('../../app/fonts/WorkSans.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-weight: 300 700
+}
+@font-face {
+    font-family: IvyPresto;
+    font-display:swap;
+    src:url('../../app/fonts/IvyPresto-Regular.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-weight: 400
+}
+@font-face {
+    font-family: IvyPresto;
+    font-display:swap;
+    src:url('../../app/fonts/IvyPresto-Light.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-weight: 300
+}
+@font-face {
+    font-family: IvyPresto;
+    font-display:swap;
+    src:url('../../app/fonts/IvyPresto-Light-Italic.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-style: italic;
+    font-weight: 300
+}
+@font-face {
+    font-family: IvyPresto;
+    font-display:swap;
+    src:url('../../app/fonts/IvyPresto-Regular-Italic.woff2') format("woff2");
+    font-optical-sizing: auto;
+    font-style: italic;
+    font-weight: 400
+}
+html {
+  scroll-behavior: smooth;
+}
+[id] {
+  scroll-margin-top: 120px;
+  @media (min-width: $xl) {
+      scroll-margin-top: 150px;
+  }
+}
+html, body {
+    overflow-x: hidden
+}
+* {
+    margin: 0;
+    padding: 0
+}
+.ff-worksans { font-family: WorkSans }
+.ff-ivypresto { font-family: IvyPresto }
+.ff-icons { font-family: 'icons' } 
+body { 
+    font-family: WorkSans;
+    color: $body-color;  
+    font-size: $body-font-size;
+    // background-image: url('http://localhost/gulp-theme/wp-content/themes/gulp-theme/dev/profesionales.jpg');          
+    // background-size: contain; 
+    // background-repeat: no-repeat; 
+    // min-height: 9314px; // 8417px home-responsive // 7119px home // 4096px contact-mobile // contact 2259px
+    // opacity: .6;
+}
+@each $name, $color in $colors {
+    .c-#{$name} { color: #{$color}; }
+    .bg-#{$name} { background-color: #{$color}; }
+    .bd-#{$name} { border-color: #{$color}; }
+    .c-hv-#{$name}:hover { color: #{$color}; }
+    .bg-hv-#{$name}:hover { background-color: #{$color}; }
+    .bd-hv-#{$name}:hover { border-color: #{$color}; }
+}
+@each $name, $color in $colors {
+    @media (min-width: $md) {
+        .c-md-#{$name} { color: #{$color}; }
+        .bg-md-#{$name} { background-color: #{$color}; }
+        .bd-md-#{$name} { border-color: #{$color}; }
+        .c-md-hv-#{$name}:hover { color: #{$color}; }
+        .bg-md-hv-#{$name}:hover { background-color: #{$color}; }
+        .bd-md-hv-#{$name}:hover { border-color: #{$color}; }
+    }
+}
+.col-a { flex: 0 0 auto; width: auto; max-width: 100%; }
+.col-f { flex: 1 0 0; max-width: 100%; min-width: 0; }
+@media (min-width: $sm) {
+    .col-sm-a { flex: 0 0 auto; width: auto; max-width: 100%; }
+    .col-sm-f { flex: 1 0 0; max-width: 100%; min-width: 0; }
+}
+@media (min-width: $md) {
+    .col-md-a { flex: 0 0 auto; width: auto; max-width: 100%; }
+    .col-md-f { flex: 1 0 0; max-width: 100%; min-width: 0; }
+}
+@media (min-width: $lg) {
+    .col-lg-a { flex: 0 0 auto; width: auto; max-width: 100%; }
+    .col-lg-f { flex: 1 0 0; max-width: 100%; min-width: 0; }
+}
+@media (min-width: $xl) {
+    .col-xl-a { flex: 0 0 auto; width: auto; max-width: 100%; }
+    .col-xl-f { flex: 1 0 0; max-width: 100%; min-width: 0; }
+}
+@media (min-width: $xxl) {
+    .col-xxl-a { flex: 0 0 auto; width: auto; max-width: 100%; }
+    .col-xx-f { flex: 1 0 0; max-width: 100%; min-width: 0; }
+}
+@media (min-width: $xxxl) {
+    .col-xxxl-a { flex: 0 0 auto; width: auto; max-width: 100%; }
+    .col-xx-f { flex: 1 0 0; max-width: 100%; min-width: 0; }
+}
+.icon-bold:before {
+  text-shadow: 0 0 1px currentColor;
+}
+.btn {
+    @extend %btn;
+}
+.btn-icon {
+    @extend %btn;
+    @extend %btn-icon;
+}
+.btn-white {
+    @extend %btn;
+    @extend %btn-white;
+}
+.btn-black {
+    @extend %btn;
+    @extend %btn-black;
+}
+.btn-light {
+    @extend %btn;
+    @extend %btn-light;
+}
+.btn-transparent {
+    @extend %btn;
+    @extend %btn-transparent;
+}
+.cover {
+    @extend %cover;
+}
+.img-cover {
+    @extend %img-cover;
+}
+.img-cover-absolute {
+    position: absolute;
+    @extend %img-cover;
+}
+.blur {
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(10px);
+}
+.bdrs-bottom-right-100 {
+    border-radius: 0 0 100px 0;
+}
+.bdrs-top-right-100 {
+    border-radius: 0 100px 0 0;
+}
+.bdrs-bottom-left-100 {
+    border-radius: 0 0 0 100px;
+}
+.dropdown-toggle i {
+	transform:rotate(0deg);
+}
+.dropdown-toggle i.rotate-angle {
+	transform:rotate(180deg);
+}
+// .dropdown {
+//     position: relative;
+// }
+// .dropdown-content {
+//     display: none;
+// }
+// .dropdown.open .dropdown-content {
+//     display: block;
+// }
+
+.box-shadow-1 {
+    box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.10);
+}
+.box-shadow-2 {
+    box-shadow: 0 6px 40px 0 rgba(0, 0, 0, 0.15);
+}
+.wpautop {
+    p {
+        margin-bottom: 15px;
+    }
+}
+/*! purgecss end ignore */

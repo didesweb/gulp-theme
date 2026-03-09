@@ -1,0 +1,225 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./utilities" as *;
+/*! purgecss start ignore */
+#header {
+  box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.08);
+  .header-blur {
+    background: rgba(255, 255, 255, 0.70);
+    backdrop-filter: blur(15px);
+  }
+  .brand {
+    width: 74px;
+    height: 18px;
+    @media (min-width: $md) {
+      width: 112px;
+      height: 27px;
+    }
+  }
+  .search-form {
+    max-width: 200px;
+    .search-field {
+      padding: 3px 3px 3px 20px;
+      height: 22px;
+      margin-bottom: 0;
+      &::placeholder {
+        font-size: 14px;
+      }
+    }
+  }
+  .menu-line-hover {
+    li {
+      a {
+        &:after {
+          content: '';
+          background-color: transparent;
+          height: 2px;
+          position: absolute;
+          bottom: 13px;
+          left: 0;
+          right: 0;
+          transition: all .4s ease;
+        }
+        &:hover:after {
+          @media (min-width: $lg) {
+            background-color: $txt-dark;
+          }
+        }
+      }
+    }
+  }
+  .bar1, .bar3 {
+    background-color: $txt-dark-secondary;
+    width: 37px;
+    height: 1px;
+    margin-top: 7px;
+    margin-bottom: 7px;
+    transition: all .4s ease;
+  }
+  .change .bar1 { 
+    transform: rotate(-45deg) translate(-2px, 2px);
+    background-color: $txt-dark-secondary;
+  }
+  .change .bar3 { 
+    transform: rotate(45deg) translate(-3px, -4px);
+    background-color: $txt-dark-secondary;
+  }
+  .productos-wrapper, .espacios-wrapper, .profesionales-wrapper {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 91px;
+    overflow-y: scroll;
+    height: calc(100vh - 91px);
+    @media (min-width: $lg) {
+      top: 143px;
+      padding-top: 40px;
+      overflow-y: unset;
+      height: unset;
+    }
+    @media (min-width: $xl) {
+      top: 157px;
+    }
+    
+    padding-bottom: 40px;
+    background: rgba(255, 255, 255, 0.40);
+    backdrop-filter: blur(30px);
+    >ul {
+      display: block;
+      @media (min-width: $lg) {
+        display: flex;
+      }
+      li {
+        display: block;
+        @media (min-width: $lg) {
+          display: inline-block;
+        }
+        &.menu-item-has-children {
+          >a {
+            display: inline-block;
+            
+          }
+        }
+        >a {
+          color: $txt-dark;
+        }
+        .sub-menu {
+          border-left: 1px solid $neutral-50;
+          li {
+            display: block;
+            a {
+              color: $txt-dark-secondary;
+              &:hover:after {
+                background-color: $neutral-50;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .espacios-wrapper {
+    
+    >ul {
+      margin: 0 auto;
+      @media (min-width: $lg) {
+        max-width: 955px;
+      }
+      @media (min-width: $xl) {
+        max-width: 1117px;
+      }
+    }
+  }
+  .productos-wrapper {
+    
+    >ul {
+      @media (min-width: $lg) {
+        max-width: 1000px;
+        margin-left: calc((100vw - (#{ $box-size-lg })  ) / 2);
+      }
+      @media (min-width: $xl) {
+        max-width: 1217px;
+        margin-right: calc((100vw - (#{ $box-size-xl })  ) / 2);
+        margin-left: auto;
+      }
+      @media (min-width: $xxl) {
+        max-width: 1217px;
+        margin-right: calc((100vw - (#{ $box-size-xxl })  ) / 2);
+      }
+      @media (min-width: $xxxl) {
+        max-width: 1217px;
+        margin-right: calc((100vw - (#{ $box-size-xxxl })  ) / 2);
+      }
+      >li {
+        width: fit-content;
+        min-width: 170px;
+      }
+    }
+  }
+  .profesionales-wrapper {
+      height: calc(100vh - 91px);
+      @media (min-width: $lg) {
+        height: unset;
+        max-width: 250px;
+        left: calc((100vw - 350px  ) / 2);
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+      @media (min-width: $xl) {
+        left: calc((100vw + 24px  ) / 2);
+      }
+      >ul {
+        display: block !important;
+        >li {
+          display: block;
+        }
+      }
+    
+    
+  }
+  .menu-extra-images {
+    margin-left: 50px;
+  }
+  .menu-img-item {
+    @media (min-width: $xl) {
+        width: 309px;
+    }
+    @media (min-width: $xxl) {
+        width: 409px;
+    }
+    @media (min-width: $xxxl) {
+        width: 449px;
+    }
+  }
+  #menu-navbar>li.menu-item-has-children>.sub-menu {
+    display: none;
+  }
+}
+.cerrar-menu {
+    position: absolute;
+    top: 23px;
+    right: 15px;
+    cursor: pointer;
+    z-index: 9999;
+    display: inline-block;
+    @media (min-width: $lg) {
+        display: none;
+    }
+}
+.open-productos-wrapper,
+.open-espacios-wrapper,
+.open-profesionales-wrapper {
+  position: relative;
+  &:after {
+    content: "\ea05";
+    font-family:'icons';
+    position: absolute;
+    top: 7px;
+    right: 15px;
+    pointer-events: none;
+    @media (min-width: $lg) {
+       content: ""; 
+    }
+  }
+}
+/*! purgecss end ignore */

@@ -1,0 +1,19 @@
+@use "./common/variables" as *;
+/*! purgecss start ignore */
+#bloque-1 {
+	height: 597px;
+	@media (min-width: $sm) {
+		height: 597px;
+	}
+	@media (min-width: $md) {
+		height: 597px;
+	}
+	@media (min-width: $lg) {
+		height: 597px;
+	}
+	@media (min-width: $xl) {
+		height: 52vw;
+		max-height: 775px;
+	}
+}
+/*! purgecss end ignore */

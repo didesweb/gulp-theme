@@ -1,0 +1,182 @@
+/* me.css by Roque Arnás Izquierdo https://didesweb.com/me-css/ */
+@use "./variables" as *;
+@use "./utilities" as *;
+/*! purgecss start ignore */
+#cookies {
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 101;
+}
+#box-cookies {
+  background: rgba(255, 255, 255, .7);
+  backdrop-filter: blur(15px);
+  bottom: 0;
+  right: 0;
+  left: 0;
+  #container-cookies {
+      width: 918px;
+      max-width: calc(100% - 30px); 
+      margin: 0 auto;
+  }
+  .texto-legal-cookies {
+    max-width: 444px;
+    a {
+      color: $dark-secondary;
+      text-decoration: underline;
+    }
+  }
+}
+.switch-cookies {
+  input[type=checkbox], input[type=checkbox]:checked, input[type=checkbox]:focus, input[type=checkbox]:hover {
+    margin-top: 4px;
+  }
+}
+#modal-cookies {
+  left: 0;
+  right: 0;
+  top: auto;
+  bottom: 0;
+  background: rgba(255, 255, 255, .7);
+  backdrop-filter: blur(15px);
+  z-index: 102;
+}
+#modal-cookies-dialog {
+  width: 918px;
+  max-width: calc(100% - 30px); 
+  left: 50%;
+  // top: 60px;
+  // transform: translate(-50%, 0);
+  // max-height: 90vh;
+  max-height: 100vh; 
+  overflow-y: scroll;
+  transform: translate(-50%, 0);
+  padding-bottom: 50px;
+  @media (min-width: $md) {
+      max-width: calc(100% - 60px); 
+      padding-bottom: 30px;
+  }
+}
+#modal-cookies-body::-webkit-scrollbar {
+  display: none;
+}
+#modal-cookies-dialog {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+// @media ( min-width: 480px ) {
+//   #modal-cookies-dialog {
+//     top: 50%;
+//     transform: translate(-50%, -50%);
+//   }
+// }
+.row-cookies {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.col-cookies {
+  display: inline-block; 
+  box-sizing: border-box;
+}
+.col-cookies-title {
+  width: calc( 100% - 60px ); 
+}
+.col-cookies-description {
+  width: calc( 100% - 80px ); 
+}
+.col-cookies-switch {
+  width: 60px; 
+}
+@media ( min-width: 576px ) {
+  .col-cookies-title {
+    width: calc( 100% - 60px ); 
+  }
+  .col-cookies-description {
+    width: calc( 100% - 100px ); 
+  }
+  .col-cookies-switch { 
+    width:60px; 
+  }
+}
+@media ( min-width: $md ) {
+  .col-cookies-title {
+    width: calc( 100% - 60px ); 
+  }
+  .col-cookies-description {
+    width: calc( 100% - 160px ); 
+  }
+  .col-cookies-switch { 
+    width:60px; 
+  }
+}
+#hidden-cookies {
+  bottom: 0;
+  transition: all .4s ease;
+  right: 0;
+  z-index: 101 !important;
+  opacity: .9;
+}
+#hidden-cookies:hover {
+  opacity: .9;
+}
+#hidden-cookies.scroll {
+  right: 0;
+}
+
+
+
+
+
+.switch-cookies {
+  position: relative;
+  display: inline-block;
+  width: 61px;
+  height: 26px;
+}
+.switch-cookies input { 
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+.slider-cookies {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: transparent;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border: 1px solid #1B1918;
+}
+.slider-cookies:before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 1px;
+  bottom: 2px;
+  background-color: #1B1918;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+input.cookies:checked + .slider-cookies {
+  background-color: #1B1918;
+}
+input.cookies:checked + .slider-cookies:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+  background-color: #fff;
+  left: 10px;
+}
+.slider-cookies.round {
+  border-radius: 34px;
+}
+.slider-cookies.round:before {
+  border-radius: 50%;
+}
+
+
+
+/*! purgecss end ignore */
